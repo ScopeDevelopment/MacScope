@@ -22,16 +22,16 @@ By utilizing Apple's SwiftUI framework the app is built with the same tools that
 
 ### Pre-Built Optimized Settings
 MacScope will come with a prebuilt optimized quick loadable setting for users who don't want to deal with the hasle and just want an experience that works. We offer that in the Configuration Tab under (Reset to Defaults -> Load Optimized Settings)
+
 <img width="933" height="241" alt="Screenshot 2026-06-18 at 4 01 10 PM" src="https://github.com/user-attachments/assets/b92a62e2-e838-432c-9dda-912e28b3dc42" />
 
-
-## Privacy and Security
+### Privacy and Security
 
 MacScope is built with privacy in mind.
 - **Local Operation:** All tasks occur locally on your machine.
 - **Privacy First:** No sensitive credentials or personal data are collected externally or stored.
 
-## Support
+### Support
 
 Need help or want to suggest a feature? Join our community:
 
