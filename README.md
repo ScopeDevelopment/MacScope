@@ -1,6 +1,6 @@
 # MacScope
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0.2-blue.svg?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-macos-blue.svg?style=for-the-badge)
 ![Status](https://img.shields.io/badge/status-preview-green.svg?style=for-the-badge)
 
